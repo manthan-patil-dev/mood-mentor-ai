@@ -1,0 +1,4 @@
+project_id = "mqitagxaoretahwtwwaq"
+
+[functions.analyze-mood]
+verify_jwt = false
